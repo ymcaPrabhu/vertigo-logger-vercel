@@ -1,0 +1,12 @@
+{
+  "name": "vertigo-logger-frontend",
+  "version": "2.0.0",
+  "description": "Enhanced Vertigo Logger - Medical Grade Episode Tracker",
+  "scripts": {
+    "build": "echo 'Static files ready'",
+    "start": "echo 'Static deployment'"
+  },
+  "keywords": ["medical", "vertigo", "health", "pwa", "analytics"],
+  "author": "Your Name",
+  "license": "MIT"
+}
