@@ -1,6 +1,6 @@
 class VertigoLogger {
     constructor() {
-        this.apiBase = '/.netlify/functions/api';
+        this.apiBase = '/api';
         this.recognition = null;
         this.isRecording = false;
         this.init();
@@ -497,7 +497,7 @@ class VertigoLogger {
         try {
             this.showStatus('Generating medical report...', 'info');
 
-            const response = await fetch(`${this.apiBase}/report/pdf`);
+            const response = await fetch(`${this.apiBase}/report`);
             if (response.ok) {
                 const blob = await response.blob();
                 const url = window.URL.createObjectURL(blob);
